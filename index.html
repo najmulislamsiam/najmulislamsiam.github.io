@@ -131,14 +131,14 @@ dialog div{display:flex;justify-content:space-between;align-items:center;gap:16p
 <div class="intro"><h1><span data-bn="যেটার ফুটেজ নেই, ">I animate what </span><mark data-bn="সেটা এঁকে দেখাই">you can't film</mark></h1>
 <p class="ask" data-bn="আপনার ভিডিওতে ম্যাপ, চার্ট বা আঁকা দৃশ্য লাগবে? লিখে পাঠান, আমি বানিয়ে দেব।">Need a map, a chart or a drawn scene in your video? Tell me, and I'll make it.</p>
 <div class="acts"><a class="btn go big1" href="https://m.me/howbdworks" data-bn="আমাকে মেসেজ দিন">Message me here</a><button class="btn line" id="play" data-bn="সাউন্ডসহ রিল দেখুন">Watch the reel with sound</button><a class="btn line" href="https://www.youtube.com/@howbdworks" data-bn="আমার ইউটিউব চ্যানেল">My YouTube channel</a></div></div></header>
-<video class="loop hero" src="media/hero.mp4" poster="media/hero.jpg" muted loop autoplay playsinline aria-label="Animated map of the Ganges from the Himalayas to the Bay of Bengal"></video>
+<video class="loop hero" poster="media/hero.jpg" muted loop autoplay playsinline aria-label="Animated map of the Ganges from the Himalayas to the Bay of Bengal"><source src="media/hero.mp4" media="(max-width:760px)" type="video/mp4"><source src="media/hd/hero.mp4" type="video/mp4"></video>
 
 <main>
 <section class="wrap case taka" id="work">
   <div class="head"><h2 data-bn="রুপি থেকে টাকা, ৭৯ দিনে">79 days from rupee to taka</h2><p class="soft" data-bn="নতুন দেশ কীভাবে নিজের টাকা পেল।">How a new country got its own money.</p></div>
   <div class="pair">
-    <figure><video class="loop" data-yt="f-CkNtPpE-k" src="media/shop.mp4" poster="media/shop.jpg" muted loop playsinline preload="none" aria-label="Shop scene"></video><figcaption data-bn="১৭ ডিসেম্বর ১৯৭১: দাম তখনো রুপিতে">17 December 1971: still paying in rupees</figcaption></figure>
-    <figure><video class="loop" data-yt="f-CkNtPpE-k" src="media/timeline2.mp4" poster="media/timeline2.jpg" muted loop playsinline preload="none" aria-label="79-day timeline"></video><figcaption data-bn="পুরো গল্প এক লাইনে">The whole story on one line</figcaption></figure>
+    <figure><video class="loop" data-yt="f-CkNtPpE-k" src="media/hd/shop.mp4" poster="media/shop.jpg" muted loop playsinline preload="none" aria-label="Shop scene"></video><figcaption data-bn="১৭ ডিসেম্বর ১৯৭১: দাম তখনো রুপিতে">17 December 1971: still paying in rupees</figcaption></figure>
+    <figure><video class="loop" data-yt="f-CkNtPpE-k" src="media/hd/timeline2.mp4" poster="media/timeline2.jpg" muted loop playsinline preload="none" aria-label="79-day timeline"></video><figcaption data-bn="পুরো গল্প এক লাইনে">The whole story on one line</figcaption></figure>
   </div>
 </section>
 
@@ -146,7 +146,7 @@ dialog div{display:flex;justify-content:space-between;align-items:center;gap:16p
   <div class="head"><h2 data-bn="গঙ্গার পানি কোথায় যায়?">Where does the Ganges water go?</h2><p class="soft" data-bn="পানির পুরো পথ, আসল ম্যাপ ডেটার ওপর আঁকা।">The water's whole path, drawn on real map data.</p></div>
   <div>
     <figure><div class="cmp" id="cmp">
-      <video class="loop" src="media/river.mp4" poster="media/river.jpg" muted loop playsinline preload="none" aria-label="River map"></video>
+      <video class="loop" src="media/hd/river.mp4" poster="media/river.jpg" muted loop playsinline preload="none" aria-label="River map"></video>
       <p class="plain" data-bn="গঙ্গা ভারতের ওপর দিয়ে এসে বাংলাদেশে পদ্মা নামে ঢোকে, তারপর যমুনা আর মেঘনার সাথে মিশে বঙ্গোপসাগরে পড়ে।">The Ganges crosses India, enters Bangladesh as the Padma, then joins the Jamuna and the Meghna on its way to the Bay of Bengal.</p>
       <input type="range" id="wipe" min="0" max="100" value="40" aria-label="Compare text and map"><span class="edge"></span></div>
       <figcaption data-bn="টেনে দেখুন: আগে লেখা, পরে ম্যাপ।">Drag to compare: text, then map.</figcaption></figure>
@@ -193,7 +193,7 @@ dialog div{display:flex;justify-content:space-between;align-items:center;gap:16p
 
 <footer><div class="wrap"><p data-bn="ম্যাপের ডেটা © OpenStreetMap contributors, Natural Earth। মেট্রোর লাইনের ছবি: তথ্য অধিদফতর (PID)। সব নমুনা আমার নিজের চ্যানেলের, ক্লায়েন্টের কাজ নয়।">Map data © OpenStreetMap contributors, Natural Earth. Metro queue photo: Press Information Department, Bangladesh. All samples are from my own channel, not client work.</p></div></footer>
 
-<dialog id="reel" aria-label="Reel"><div><span id="cap" data-bn="রিল, ১৭ সেকেন্ড">Reel, 17 seconds</span><button class="btn line" id="shut" data-bn="বন্ধ করুন">Close</button></div><video id="rv" src="media/reel.mp4" poster="media/reel.jpg" controls playsinline preload="none"></video><div class="after"><a class="btn go" id="yt" target="_blank" rel="noopener" href="https://www.youtube.com/@howbdworks"></a><a class="btn line" href="https://m.me/howbdworks" data-bn="এমন একটা চাই, মেসেজ দিন">I want one like this</a></div></dialog>
+<dialog id="reel" aria-label="Reel"><div><span id="cap" data-bn="রিল, ১৭ সেকেন্ড">Reel, 17 seconds</span><button class="btn line" id="shut" data-bn="বন্ধ করুন">Close</button></div><video id="rv" src="media/hd/reel.mp4" poster="media/reel.jpg" controls playsinline preload="none"></video><div class="after"><a class="btn go" id="yt" target="_blank" rel="noopener" href="https://www.youtube.com/@howbdworks"></a><a class="btn line" href="https://m.me/howbdworks" data-bn="এমন একটা চাই, মেসেজ দিন">I want one like this</a></div></dialog>
 
 <script>
 {
@@ -205,10 +205,10 @@ const setLang=x=>{l=x;root.lang=x;tr.forEach(e=>e.textContent=e.dataset[x]);$('l
 $('lang').onclick=()=>{setLang(l==='bn'?'en':'bn');try{localStorage.setItem('lang',l)}catch{}};
 $('wipe').oninput=e=>$('cmp').style.setProperty('--x',e.target.value+'%');
 const show=(src,poster,reel,cap,id)=>{const y=$('yt');y.href=id?'https://youtu.be/'+id:'https://www.youtube.com/@howbdworks';y.textContent=id?(l==='bn'?'পুরো ভিডিও ইউটিউবে দেখুন':'Watch the full video on YouTube'):(l==='bn'?'ইউটিউব চ্যানেলে আরও দেখুন':'See more on my YouTube channel');const v=$('rv');v.src=src;v.poster=poster;v.loop=!reel;v.muted=!reel;$('cap').textContent=cap;$('reel').showModal();v.play().catch(()=>{})};
-const openReel=()=>show('media/reel.mp4','media/reel.jpg',true,$('cap').dataset[l]);
+const openReel=()=>show('media/hd/reel.mp4','media/reel.jpg',true,$('cap').dataset[l]);
 $('play').onclick=openReel;
 document.querySelectorAll('video.loop').forEach(v=>{if(v.closest('.cmp'))return;
- const go=v.classList.contains('hero')?openReel:()=>show(v.getAttribute('src'),v.getAttribute('poster'),false,(v.parentElement.querySelector('figcaption b')||v.parentElement.querySelector('figcaption')).textContent,v.dataset.yt);
+ const go=v.classList.contains('hero')?openReel:()=>show(v.getAttribute('src').replace(/media\/(?!hd)/,'media/hd/'),v.getAttribute('poster'),false,(v.parentElement.querySelector('figcaption b')||v.parentElement.querySelector('figcaption')).textContent,v.dataset.yt);
  v.classList.add('open');v.tabIndex=0;v.setAttribute('role','button');v.onclick=go;v.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
 $('shut').onclick=()=>$('reel').close();
 $('reel').onclose=()=>$('rv').pause();
