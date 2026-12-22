@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>নাজমুল ইসলাম সিয়াম | ভিডিও এডিটর</title>
+<meta name="description" content="বাংলা ভিডিওর জন্য অ্যানিমেটেড ম্যাপ, চার্ট আর আঁকা দৃশ্য। নমুনা আর দাম দেখুন।">
+<meta property="og:title" content="নাজমুল ইসলাম সিয়াম | ভিডিও এডিটর">
+<meta property="og:description" content="বাংলা ভিডিওর জন্য অ্যানিমেটেড ম্যাপ, চার্ট আর আঁকা দৃশ্য।">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://najmulislamsiam.github.io/">
+<meta property="og:image" content="https://najmulislamsiam.github.io/media/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://najmulislamsiam.github.io/">
+<link rel="icon" href="media/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@600;700;800&family=Hind+Siliguri:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--deep:#111;--ink:#111;--soft:#555a61;--sun:#ffe11a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Hind Siliguri","Noto Sans Bengali",sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h1,h2,h3,.big{font-family:"Anek Bangla","Noto Sans Bengali",sans-serif;font-weight:700;word-spacing:.1em;text-wrap:balance}
+h1{font-size:clamp(42px,7.4vw,96px);line-height:1.12;font-weight:800;letter-spacing:-.01em}
+h1 mark{color:inherit;background:linear-gradient(var(--sun) 0 0) 0 64%/100% 32% no-repeat;padding-inline:.08em;margin-inline:-.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+h2{font-size:clamp(32px,4.4vw,56px);line-height:1.14}
+h3{font-size:24px;line-height:1.3}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+.soft{color:var(--soft)}
+video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--deep)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:6px 22px;border:0;background:var(--deep);color:#fff;font-weight:600;text-decoration:none;cursor:pointer}
+.btn:hover{background:#3a3d42}
+#play{background:var(--sun);color:#111}
+#play:hover{background:#111;color:#fff}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.line:hover{background:#111;color:#fff}
+
+.top{display:flex;align-items:center;gap:28px;padding-block:12px;border-bottom:2px solid #111}
+.top nav{display:flex;gap:28px}
+.top a,.top button{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.top a:hover{text-decoration:underline}
+.top .me{margin-right:auto;gap:12px}
+.me img{flex:none;border-radius:50%}
+.me b,.me small{display:block}
+.me b{font:700 23px/1.2 "Anek Bangla","Noto Sans Bengali",sans-serif;word-spacing:.08em}
+.me small{font-size:15px;line-height:1.35;color:var(--soft)}
+.top button{padding:0 14px;border:2px solid #111;background:none;font-weight:600;cursor:pointer}
+.top button:hover{background:#111;color:#fff}
+.intro{padding-block:clamp(36px,5vw,72px) clamp(28px,3.4vw,48px)}
+.sub{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 48px;margin-top:clamp(18px,2.4vw,32px)}
+.sub p{font-size:clamp(18px,1.7vw,22px)}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero{aspect-ratio:auto;height:min(74vh,46.4vw);min-height:300px}
+.case{padding-top:clamp(64px,8vw,120px)}
+.light{margin-top:clamp(64px,8vw,120px)}
+.head{margin-bottom:28px}
+.head p{margin-top:8px;font-size:clamp(18px,1.5vw,20px)}
+.taka{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);grid-template-rows:1fr auto;gap:0 32px}
+.taka .head{grid-column:2}
+.taka .head h2{font-size:clamp(32px,3.6vw,48px)}
+.taka .pair{display:contents}
+.taka figure:first-child{grid-column:1;grid-row:1/3}
+.taka figure+figure{grid-column:2}
+figcaption{padding-top:8px;font-size:15px;color:var(--soft)}
+.styles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,.86fr);gap:24px 16px}
+.styles b{display:block;font-size:19px;font-weight:600;color:var(--ink);line-height:1.4}
+.tall{grid-column:4;grid-row:1/3;display:flex;flex-direction:column}
+.tall video{flex:1;height:0;aspect-ratio:auto}
+
+.cmp{position:relative;--x:40%;overflow:hidden}
+.cmp video{aspect-ratio:16/9}
+.plain{position:absolute;inset:0;display:grid;place-items:center;padding:0 12%;background:#eceef0;color:#232b36;text-align:center;font-size:clamp(17px,2.4vw,30px);line-height:1.5;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.edge{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1px;background:var(--sun);pointer-events:none}
+.edge::after{content:"";position:absolute;top:50%;left:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:var(--sun) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23101820' stroke-width='3'%3E%3Cpath d='M18 16l-8 8 8 8M30 16l8 8-8 8'/%3E%3C/svg%3E")}
+.cmp input:focus-visible~.edge{outline:3px solid #fff}
+
+.light{background:#f1f2f4}
+.sec{padding-block:clamp(56px,7vw,96px)}
+.rates{margin-top:28px}
+.rates div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:4px 40px;align-items:baseline;padding:22px 0;border-top:1px solid #111}
+.rates .big{font-size:clamp(24px,2.6vw,32px);white-space:nowrap;text-align:right}
+.order{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 64px}
+.order p{font-size:clamp(18px,1.7vw,22px);margin-bottom:22px}
+.qa{padding-bottom:clamp(56px,7vw,96px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 48px}
+.qa h3{margin-bottom:8px}
+footer{background:var(--deep);color:#c9ccd1;font-size:15px;padding-block:28px}
+dialog{width:min(1100px,94vw);max-width:none;padding:0;border:0;background:var(--deep);color:#fff}
+dialog::backdrop{background:#0c1016e6}
+dialog video{object-fit:contain}
+dialog div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 14px}
+@media(max-width:760px){
+ .order,.qa{grid-template-columns:minmax(0,1fr)}
+ .cmp video{aspect-ratio:4/3}
+ .styles{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+ .styles b{font-size:17px}
+ .tall{grid-column:2;grid-row:3/5}
+ .rates div{grid-template-columns:minmax(0,1fr)}
+ .rates .big{text-align:left}
+ .taka{display:block}
+ .taka figure+figure{margin-top:20px}
+ .hero{height:44vh;object-position:30% 50%}
+ .top nav{display:none}
+ .top{gap:12px}
+ .top .me{gap:10px}
+ .me img{width:46px;height:46px}
+ .me b{font-size:18px}
+ .me small{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap"><div class="top"><a class="me" href="https://www.youtube.com/@howbdworks"><img src="media/logo.png" alt="" width="56" height="56"><span><b data-en="How Bangladesh Works">বাংলাদেশ যেভাবে চলে</b><small data-en="Najmul Islam Siam's channel">নাজমুল ইসলাম সিয়ামের চ্যানেল</small></span></a><nav><a href="#work" data-en="Work">কাজ</a><a href="#styles" data-en="Styles">স্টাইল</a><a href="#rates" data-en="Prices">দাম</a><a href="#order" data-en="Contact">যোগাযোগ</a></nav><button id="lang" lang="en">English</button></div>
+<div class="intro"><h1><span data-en="I animate what ">যার ফুটেজ নেই, </span><mark data-en="you can't film">সেটা এঁকে দেখাই</mark></h1>
+<div class="sub"><p data-en="Video editor for maps, data and drawn scenes.">ভিডিও এডিটর। ম্যাপ, ডেটা আর আঁকা দৃশ্য বানাই।</p>
+<div class="acts"><button class="btn" id="play" data-en="Watch the reel with sound">সাউন্ডসহ রিল দেখুন</button><a class="btn line" href="https://www.youtube.com/@howbdworks" data-en="My YouTube channel">আমার ইউটিউব চ্যানেল</a></div></div></div></header>
+<video class="loop hero" src="media/hero.mp4" poster="media/hero.jpg" muted loop autoplay playsinline aria-label="হিমালয় থেকে বঙ্গোপসাগর পর্যন্ত গঙ্গার অ্যানিমেটেড ম্যাপ"></video>
+
+<main>
+<section class="wrap case taka" id="work">
+  <div class="head"><h2 data-en="79 days from rupee to taka">রুপি থেকে টাকা, ৭৯ দিনে</h2><p class="soft" data-en="How a new country got its own money.">নতুন দেশ কীভাবে নিজের টাকা পেল।</p></div>
+  <div class="pair">
+    <figure><video class="loop" src="media/shop.mp4" poster="media/shop.jpg" muted loop playsinline preload="none" aria-label="দোকানের দৃশ্য"></video><figcaption data-en="17 December 1971: still paying in rupees">১৭ ডিসেম্বর ১৯৭১: দাম তখনো রুপিতে</figcaption></figure>
+    <figure><video class="loop" src="media/timeline2.mp4" poster="media/timeline2.jpg" muted loop playsinline preload="none" aria-label="৭৯ দিনের টাইমলাইন"></video><figcaption data-en="The whole story on one line">পুরো গল্প এক লাইনে</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap case ganga">
+  <div class="head"><h2 data-en="Where does the Ganges water go?">গঙ্গার পানি কোথায় যায়?</h2><p class="soft" data-en="The water's whole path, drawn on real map data.">পানির পুরো পথ, আসল ম্যাপ ডেটার ওপর আঁকা।</p></div>
+  <div>
+    <figure><div class="cmp" id="cmp">
+      <video class="loop" src="media/river.mp4" poster="media/river.jpg" muted loop playsinline preload="none" aria-label="নদীপথের ম্যাপ"></video>
+      <p class="plain" data-en="The Ganges crosses India, enters Bangladesh as the Padma, then joins the Jamuna and the Meghna on its way to the Bay of Bengal.">গঙ্গা ভারতের ওপর দিয়ে এসে বাংলাদেশে পদ্মা নামে ঢোকে, তারপর যমুনা আর মেঘনার সাথে মিশে বঙ্গোপসাগরে পড়ে।</p>
+      <input type="range" id="wipe" min="0" max="100" value="40" aria-label="লেখা আর ম্যাপের তুলনা"><span class="edge"></span></div>
+      <figcaption data-en="Drag to compare: text, then map.">টেনে দেখুন: আগে লেখা, পরে ম্যাপ।</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap case" id="styles">
+  <div class="head"><h2 data-en="Seven styles, one sample of each">সাতটা স্টাইল, প্রতিটার একটা নমুনা</h2><p class="soft" data-en="Pick one, or mix two.">একটা বেছে নিন, বা দুইটা মেশান।</p></div>
+  <div class="styles">
+    <figure><video class="loop" src="media/farakka.mp4" poster="media/farakka.jpg" muted loop playsinline preload="none" aria-label="ম্যাপ"></video><figcaption><b data-en="Maps">ম্যাপ</b><span data-en="Rivers, roads, borders">নদী, রাস্তা, সীমান্ত</span></figcaption></figure>
+    <figure><video class="loop" src="media/st_dark.mp4" poster="media/st_dark.jpg" muted loop playsinline preload="none" aria-label="ডার্ক গ্রাফিক্স"></video><figcaption><b data-en="Dark graphics">ডার্ক গ্রাফিক্স</b><span data-en="Icons and colour for ideas">ধারণা বোঝাতে আইকন আর রঙ</span></figcaption></figure>
+    <figure><video class="loop" src="media/st_paper.mp4" poster="media/st_paper.jpg" muted loop playsinline preload="none" aria-label="কাগজের কোলাজ"></video><figcaption><b data-en="Paper collage">কাগজের কোলাজ</b><span data-en="Tape, stamps, paper cards">টেপ, সিল, কাগজের কার্ড</span></figcaption></figure>
+    <figure><video class="loop" src="media/st_photo.mp4" poster="media/st_photo.jpg" muted loop playsinline preload="none" aria-label="ছবির ওপর তথ্য"></video><figcaption><b data-en="Data over photos">ছবির ওপর তথ্য</b><span data-en="Real photos with numbers on top">আসল ছবি, ওপরে সংখ্যা</span></figcaption></figure>
+    <figure><video class="loop" src="media/st_doc.mp4" poster="media/st_doc.jpg" muted loop playsinline preload="none" aria-label="নথি আর হাইলাইট"></video><figcaption><b data-en="Documents">নথি আর হাইলাইট</b><span data-en="Key lines marked in a report">খবর বা কাগজের লাইন দাগানো</span></figcaption></figure>
+    <figure><video class="loop" src="media/st_drawn.mp4" poster="media/st_drawn.jpg" muted loop playsinline preload="none" aria-label="আঁকা দৃশ্য"></video><figcaption><b data-en="Drawn scenes">আঁকা দৃশ্য</b><span data-en="Cities, people, traffic">শহর, মানুষ, গাড়ি</span></figcaption></figure>
+    <figure class="tall"><video class="loop" src="media/st_short.mp4" poster="media/st_short.jpg" muted loop playsinline preload="none" aria-label="শর্টস আর রিলস"></video><figcaption><b data-en="Shorts and Reels">শর্টস আর রিলস</b><span data-en="Vertical video for phones">ফোনের জন্য খাড়া ভিডিও</span></figcaption></figure>
+  </div>
+</section>
+
+</main>
+
+<section class="light" id="rates"><div class="wrap sec">
+  <h2 data-en="Prices">দাম</h2>
+  <p class="soft" style="margin-top:8px" data-en="Per scene, up to 20 seconds. One free revision. 1080p MP4.">প্রতি দৃশ্য, ২০ সেকেন্ড পর্যন্ত। একবার ফ্রি সংশোধন। ১০৮০পি MP4।</p>
+  <div class="rates">
+    <div><h3 data-en="Chart or timeline">চার্ট বা টাইমলাইন</h3><p class="soft" data-en="Numbers, dates, comparisons, phone screens">সংখ্যা, তারিখ, তুলনা, ফোনের স্ক্রিন</p><p class="big" data-en="from Tk 1,500">১,৫০০ টাকা থেকে</p></div>
+    <div><h3 data-en="Animated map">অ্যানিমেটেড ম্যাপ</h3><p class="soft" data-en="Rivers, roads, borders, districts">নদী, রাস্তা, সীমান্ত, জেলা</p><p class="big" data-en="from Tk 2,000">২,০০০ টাকা থেকে</p></div>
+    <div><h3 data-en="Drawn scene">আঁকা দৃশ্য</h3><p class="soft" data-en="Shops, streets, people">দোকান, রাস্তা, মানুষ</p><p class="big" data-en="from Tk 2,500">২,৫০০ টাকা থেকে</p></div>
+  </div>
+</div></section>
+
+<section id="order">
+  <div class="wrap sec order">
+    <h2 data-en="Need something like this?">এমন কিছু লাগবে?</h2>
+    <div><p data-en="Send me your video's link and what you want to show. I'll reply with the price and the date.">আপনার ভিডিওর লিংক আর কী দেখাতে চান, লিখে পাঠান। দাম আর কবে দেব, জানিয়ে দেব।</p>
+    <a class="btn" href="https://m.me/howbdworks" data-en="Message me on Facebook">ফেসবুকে মেসেজ দিন</a></div>
+  </div>
+  <div class="wrap qa">
+    <div><h3 data-en="Will it match my channel?">আমার চ্যানেলের সাথে মিলবে?</h3><p class="soft" data-en="Yes. Send me one video and I'll match its colours and fonts.">মিলবে। একটা ভিডিও দিন, সেই রঙ আর ফন্টে বানাব।</p></div>
+    <div><h3 data-en="Do you use AI?">AI ব্যবহার করেন?</h3><p class="soft" data-en="Yes, for speed. I decide what goes on screen and check the facts.">করি, দ্রুত কাজের জন্য। কী দেখাব আমি ঠিক করি, তথ্যও মিলিয়ে নিই।</p></div>
+    <div><h3 data-en="What will I see first?">আগে কী দেখতে পাব?</h3><p class="soft" data-en="A still frame. I animate after you approve it.">একটা স্থির ছবি। আপনি হ্যাঁ বললে অ্যানিমেশন শুরু।</p></div>
+  </div>
+</section>
+
+<footer><div class="wrap"><p data-en="Map data © OpenStreetMap contributors, Natural Earth. Metro queue photo: Press Information Department, Bangladesh. All samples are from my own channel, not client work.">ম্যাপের ডেটা © OpenStreetMap contributors, Natural Earth। মেট্রোর লাইনের ছবি: তথ্য অধিদফতর (PID)। সব নমুনা আমার নিজের চ্যানেলের, ক্লায়েন্টের কাজ নয়।</p></div></footer>
+
+<dialog id="reel" aria-label="Reel"><div><span data-en="Reel, 17 seconds">রিল, ১৭ সেকেন্ড</span><button class="btn line" id="shut" data-en="Close">বন্ধ করুন</button></div><video id="rv" src="media/reel.mp4" poster="media/reel.jpg" controls playsinline preload="none"></video></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i), still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const root=document.documentElement, tr=[...document.querySelectorAll('[data-en]')];
+tr.forEach(e=>e.dataset.bn=e.textContent);
+let l='bn';
+const setLang=x=>{l=x;root.lang=x;tr.forEach(e=>e.textContent=e.dataset[x]);$('lang').textContent=x==='bn'?'English':'বাংলা';$('lang').lang=x==='bn'?'en':'bn';document.title=x==='bn'?'নাজমুল ইসলাম সিয়াম | ভিডিও এডিটর':'Najmul Islam Siam | Video editor'};
+$('lang').onclick=()=>{setLang(l==='bn'?'en':'bn');try{localStorage.setItem('lang',l)}catch{}};
+$('wipe').oninput=e=>$('cmp').style.setProperty('--x',e.target.value+'%');
+$('play').onclick=()=>{$('reel').showModal();$('rv').currentTime=0;$('rv').play().catch(()=>{})};
+$('shut').onclick=()=>$('reel').close();
+$('reel').onclose=()=>$('rv').pause();
+$('reel').onclick=e=>{if(e.target===$('reel'))$('reel').close()};
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(!still)e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()}),{threshold:.2});
+document.querySelectorAll('.loop').forEach(v=>{if(still){v.autoplay=false;v.pause();v.controls=true}seen.observe(v)});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h==='en'||h==='bn')setLang(h)});
+let saved;try{saved=localStorage.getItem('lang')}catch{}
+setLang(location.hash==='#en'?'en':location.hash==='#bn'?'bn':saved==='en'?'en':'bn');
+}
+</script>
+</body>
+</html>
